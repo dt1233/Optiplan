@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://via.placeholder.com/150/0f172a/3b82f6?text=OP" alt="OptiPlan Logo" width="120" />
   <h1>📈 Optiplan</h1>
   <p><b>Kurumsal Verimlilik, Dijital Dönüşüm ve Operasyonel Algoritma Yönetim Sistemi</b></p>
 
